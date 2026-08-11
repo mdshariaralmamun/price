@@ -1,0 +1,21 @@
+# VCS
+.git
+.gitignore
+
+# dependencies & build output (rebuilt inside the image)
+node_modules
+.next
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# docker / deploy files not needed in the image
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# docs
+README.md
+DEPLOY.md
